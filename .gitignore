@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Sports Identity</title>
+
+  <!-- Apple-like font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      height: 100vh;
+      background: url('IMG_6416.JPG') center/cover no-repeat;
+      display: flex;
+      align-items: flex-end;
+      padding: 60px;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 64px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .hero p {
+      margin-top: 10px;
+      font-size: 18px;
+      opacity: 0.8;
+    }
+
+    /* Section */
+    .section {
+      padding: 80px 10%;
+    }
+
+    .section h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+      font-weight: 600;
+    }
+
+    /* Card Layout (Apple Music style) */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.4s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+    }
+
+    .card-text {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      z-index: 2;
+    }
+
+    .card-text h3 {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .card-text p {
+      font-size: 14px;
+      opacity: 0.7;
+    }
+
+    /* Profile Section */
+    .profile {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .profile img {
+      width: 320px;
+      border-radius: 20px;
+    }
+
+    .profile-text {
+      max-width: 500px;
+    }
+
+    .profile-text h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .profile-text p {
+      line-height: 1.6;
+      opacity: 0.8;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 40px;
+      font-size: 14px;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Your Name</h1>
+      <p>Sports · Culture · Identity</p>
+    </div>
+  </section>
+
+  <!-- Profile -->
+  <section class="section profile">
+    <img src="IMG_2976.JPG" alt="profile">
+    <div class="profile-text">
+      <h2>About Me</h2>
+      <p>
+        我來自運動文化與個人風格的交會點。  
+        在場上，我是專注與爆發力；在場下，我是風格與態度。  
+        我相信運動不只是競技，而是一種生活方式與自我表達。
+      </p>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="section">
+    <h2>Highlights</h2>
+    <div class="cards">
+
+      <div class="card">
+        <img src="IMG_6416.JPG">
+        <div class="card-text">
+          <h3>Game Mode</h3>
+          <p>競技狀態</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="IMG_2976.JPG">
+        <div class="card-text">
+          <h3>Style</h3>
+          <p>個人風格</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="IMG_6416.JPG">
+        <div class="card-text">
+          <h3>Focus</h3>
+          <p>專注力</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Your Name — Built with identity & motion
+  </footer>
+
+</body>
+</html>
